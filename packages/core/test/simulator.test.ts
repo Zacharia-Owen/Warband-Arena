@@ -47,7 +47,7 @@ describe('simulate: invariants(holding for every seed)', () => {
         }
     });
 
-    it('a winner has survirvors, and only their own side (or round cap ended)', () => {
+    it('a winner has survivors, and only their own side (or round cap ended)', () => {
         for (const seed of seeds) {
             const r = simulate([knight, mage], [archer, assassin], seed);
             if (r.rounds < MAX_ROUNDS && r.winner !== 'draw') {
