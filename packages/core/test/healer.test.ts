@@ -72,6 +72,7 @@ describe('simulate: healer decision rule (replayed from the log)', () => {
                         attacksChecked++
                     }
                 }
+                expect(e.targetHp).toBeLessThanOrEqual(maxHp(e.target));
                 hp.set(e.target, e.targetHp);
             }
         }
